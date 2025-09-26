@@ -301,6 +301,7 @@ export const Urls = {
   AssignVendorList:"/getVendorCostList",
   PoEligibility:"/getPoEligibility",
     filterPoEligibility:"/poEligibility",
+     vendorNameOnWorkDescriptionInDeallocateTask:"/vendorName/DeAllocate"
  
 
 
