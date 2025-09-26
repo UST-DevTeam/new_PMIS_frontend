@@ -264,12 +264,12 @@ const VendorCostForm = ({
       );
 
       
-      // dispatch(
-      //   VendorActions.getVendorCostprojectTypeList(
-      //     true,
-      //     `customerId=${selectedCustomer}&projectType=${projectType}`
-      //   )
-      // );
+      dispatch(
+        VendorActions.getVendorCostprojectTypeList(
+          true,
+          `customerId=${selectedCustomer}&projectType=${projectType}`
+        )
+      );
     }
      else {
       console.warn("Please select Customer and Project Group first");
