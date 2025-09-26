@@ -8,6 +8,7 @@ import {
     GET_VENDOR_COST_MILESTONE,
     GET_VENDOR_COST_MILESTONE_LIST,
     GET_VENDOR_COST_PROJECTGROUP_LIST,
+    GET_VENDOR_COST_PROJECTID_LIST,
     GET_VENDOR_COST_PROJECTTYPE_LIST,
     GET_VENDOR_COST_SUBPROJECT_LIST,
     GET_VENDOR_COST_VENDORS_LIST,
@@ -203,6 +204,16 @@ const VendorActions = {
         } catch (error) {
         }
     },
+    getVendorCostProjectIdList:(reset=true,args="") => async (dispatch, _) => {
+        try {
+            const res = await Api.get({ url:`${Urls.get_vendortCostProjectIdList}${args!=""?"?"+args:""}`, reset })
+            if (res?.status !== 200) return
+            let dataAll = res?.data?.data
+            dispatch(GET_VENDOR_COST_PROJECTID_LIST({dataAll,reset}))
+        } catch (error) {
+        }
+    },
+
     getVendorCostprojectTypeList:(reset=true,args="") => async (dispatch, _) => {
         
         try {

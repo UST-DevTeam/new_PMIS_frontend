@@ -94,8 +94,8 @@ export const Urls = {
   vendor_project_allocation: "/vendorProjectAllocation",
   vendor_project_list: "/vendorSiteId",
   vendor_project_tracking: "/vendor/myTask",
-  getZoneByCustomerId:"/gp/zone2",
-  vendorProjects:"/vendor/ProjectType",
+  getZoneByCustomerId: "/gp/zone2",
+  vendorProjects: "/vendor/ProjectType",
   filter_vendor_subProject: "/filter/vendor/subProject",
   get_vendorCostMilestone: "/vendor/milestone",
   get_vendortCostMilestoeList: "/vendor/milestoneList",
@@ -247,8 +247,8 @@ export const Urls = {
   current_user_PID: "/currentuser/ProjectId",
   current_user_circle_projectId: "/currentuser/Circle/projectId",
   current_user_cost_center: "/currentuser/CostCenter",
-  current_user_customer:"/currentuser/customer",
-  current_user_business_unit:"/currentuser/businessUnit",
+  current_user_customer: "/currentuser/customer",
+  current_user_business_unit: "/currentuser/businessUnit",
 
   // super admin compiliance starts  -----
 
@@ -286,23 +286,24 @@ export const Urls = {
   getPvaData: "/forms/EVMActual",
 
 
-  ptwCustomers:'/Ptw/customers',
-  ptwEmployee:'/Ptw/employee',
-  ptwProjectType:'/Ptw/projectType',
-  PtwProjectGroup:'/Ptw/projectGroup',
-  PtwCircle:'/Ptw/circleList',
-  l1ApproverSubmit:'/Ptw/MDBApprover',
-  PTWBackup:'/ptw/backupLog',
-  ApproverPageData:'/approverData',
-  ApproverPageDataForm:'/rtwsGetFormsData',
-  PtwApproverPage:'/getPtwApprover',
-  PtwRejectionPage:"/show/ptw/rejectionreason",
-  PtwApproverPageAlert:"/getPtwApprover",
-  AssignVendorList:"/getVendorCostList",
-  PoEligibility:"/getPoEligibility",
-    filterPoEligibility:"/poEligibility",
-     vendorNameOnWorkDescriptionInDeallocateTask:"/vendorName/DeAllocate"
- 
+  ptwCustomers: '/Ptw/customers',
+  ptwEmployee: '/Ptw/employee',
+  ptwProjectType: '/Ptw/projectType',
+  PtwProjectGroup: '/Ptw/projectGroup',
+  PtwCircle: '/Ptw/circleList',
+  l1ApproverSubmit: '/Ptw/MDBApprover',
+  PTWBackup: '/ptw/backupLog',
+  ApproverPageData: '/approverData',
+  ApproverPageDataForm: '/rtwsGetFormsData',
+  PtwApproverPage: '/getPtwApprover',
+  PtwRejectionPage: "/show/ptw/rejectionreason",
+  PtwApproverPageAlert: "/getPtwApprover",
+  AssignVendorList: "/getVendorCostList",
+  PoEligibility: "/getPoEligibility",
+  filterPoEligibility: "/poEligibility",
+  vendorNameOnWorkDescriptionInDeallocateTask: "/vendorName/DeAllocate",
+  get_vendortCostProjectIdList: "/vendorCost/projectIdList",
+
 
 
 };

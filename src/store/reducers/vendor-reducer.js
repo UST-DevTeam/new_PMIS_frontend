@@ -13,7 +13,8 @@ const initialState = {
     getVendorCostSubProjectTypeList: [],
     getVendorCostVendorsList: [],
     getProjectType: [],
-    getfilterPOEligibility:[]
+    getfilterPOEligibility:[],
+    getVendorCostProjectIdList:[]
 }
 
 const vendorData = createSlice({
@@ -116,6 +117,14 @@ const vendorData = createSlice({
                 state.getVendorCostSubProjectTypeList = [...state.getVendorCostSubProjectTypeList, ...payload.dataAll]
             }
         },
+         GET_VENDOR_COST_PROJECTID_LIST: (state, { payload }) => {
+                if (payload.reset) {
+                    state.getVendorCostProjectIdList = payload.dataAll
+                } else {
+                    state.getVendorCostProjectIdList = [...state.getVendorCostProjectIdList, ...payload.dataAll]
+                }
+            },
+
         GET_PROJECT_TYPE: (state, { payload }) => {
             if (payload.reset) {
                 state.getProjectType = payload.dataAll
@@ -126,5 +135,5 @@ const vendorData = createSlice({
     }
 })
 
-export const { GET_VENDOR_DETAILS,GET_FILTER_POELIGIBILITY,GET_PO_ELIGIBILITY, GET_VENDOR_PROJECT_LIST, GET_VENDOR_PROJECT_TRAKING, GET_VENDOR_SUBPROJECT, GET_VENDORACTIVITY_SUBPROJECT_LIST, GET_VENDOR_COST_MILESTONE, GET_VENDOR_COST_MILESTONE_LIST, GET_VENDOR_COST_PROJECTGROUP_LIST, GET_VENDOR_COST_SUBPROJECT_LIST, GET_VENDOR_COST_PROJECTTYPE_LIST, GET_VENDOR_COST_VENDORS_LIST, GET_PROJECT_TYPE } = vendorData.actions
+export const { GET_VENDOR_DETAILS,GET_VENDOR_COST_PROJECTID_LIST,GET_FILTER_POELIGIBILITY,GET_PO_ELIGIBILITY, GET_VENDOR_PROJECT_LIST, GET_VENDOR_PROJECT_TRAKING, GET_VENDOR_SUBPROJECT, GET_VENDORACTIVITY_SUBPROJECT_LIST, GET_VENDOR_COST_MILESTONE, GET_VENDOR_COST_MILESTONE_LIST, GET_VENDOR_COST_PROJECTGROUP_LIST, GET_VENDOR_COST_SUBPROJECT_LIST, GET_VENDOR_COST_PROJECTTYPE_LIST, GET_VENDOR_COST_VENDORS_LIST, GET_PROJECT_TYPE } = vendorData.actions
 export default vendorData.reducer
