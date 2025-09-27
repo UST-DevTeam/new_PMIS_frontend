@@ -72,8 +72,8 @@ export const calculateCompletionCriteriaPaylaod =(itemCodeAllInputs,data,mileSto
             const quantityCode = data[`quantity0${i+1}`];
 
             if (
-                (itemCode && !quantityCode) ||
-                (!itemCode && quantityCode)
+                ((itemCode && !quantityCode) ||
+                (!itemCode && quantityCode))&& i===0
             ) {
                 falseKey = true;
                 break;
@@ -101,6 +101,7 @@ export const calculateCompletionCriteriaPaylaod =(itemCodeAllInputs,data,mileSto
             
             const quantityValue = data[quantityKey];
 
+
             if (quantityValue && quantityValue !== "") {
                 const numbericQuantity = Number(quantityValue);
 
@@ -126,6 +127,15 @@ export const calculateCompletionCriteriaPaylaod =(itemCodeAllInputs,data,mileSto
                 data[itemDescriptionKey] = itemCodeDescription
                 data[quantityKey] = numbericQuantity;
                 }
+            }
+            if(i==2){
+                console.log(data[itemCodeKey],"___itemCodeKey__")
+            }
+            if(data[itemCodeKey]===""){
+                delete  data[itemCodeKey]
+                delete  data[quantityKey]
+                delete  data[itemDescriptionKey]
+                delete  data[itemRate]
             }
         }
          data['amount'] = totalAmount;
